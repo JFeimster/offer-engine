@@ -35,4 +35,3 @@ async function callWixMCP(method, params = {}, endpoint) {
   const data = await response.json();
   return data;
 }
- 
